@@ -1,11 +1,6 @@
-# Funciones con el nombre de cada estudiante
-# Una función por estudiante
-
-
+def imprimir_daniel():
+    print("Daniel Castillejos")
 
 if __name__ == "__main__":
-  print("Los nombres de los estudiantes son:")
-
-  #Llamados a la función de cada nombre 
-
-  
+    print("Los nombres de los estudiantes son:")
+    imprimir_daniel()
